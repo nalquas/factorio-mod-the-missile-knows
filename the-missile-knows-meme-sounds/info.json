@@ -1,0 +1,10 @@
+{
+  "name": "the-missile-knows-meme-sounds",
+  "version": "1.0.0",
+  "title": "The missile knows where it is Meme Sounds",
+  "author": "nalquas",
+  "homepage": "https://github.com/nalquas/factorio-mod-the-missile-knows",
+  "description": "Simple Factorio mod that replaces all rocket turret sounds with 'The missile knows where it is' lines.",
+  "factorio_version": "2.1",
+  "dependencies": ["space-age"]
+}
